@@ -1,0 +1,1184 @@
+{
+	"info": {
+		"_postman_id": "6cfd22dc-7da4-4d92-be3f-354e1407803d",
+		"name": "north-cradit",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12747007"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Store Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "phone",
+									"value": "5050050500",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-login",
+							"host": [
+								"{{SITE_URL}}store-login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp Login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "otp",
+									"value": "234966",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}verify-otp-login",
+							"host": [
+								"{{SITE_URL}}verify-otp-login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Profile",
+			"item": [
+				{
+					"name": "Store Referral Code",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "referral_code",
+									"value": "GYIPWC",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-referral-code",
+							"host": [
+								"{{SITE_URL}}store-referral-code"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Profile",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "first_name",
+									"value": "carlos",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "john",
+									"type": "text"
+								},
+								{
+									"key": "birth_date",
+									"value": "2022/02/02",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "pin_code",
+									"value": "562202",
+									"type": "text"
+								},
+								{
+									"key": "employee_type",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "lu_company_name_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "lu_salary_mode_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "monthly_income",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "pan_number",
+									"value": "BNZPM2501F",
+									"description": "BNZPM2501F",
+									"type": "text"
+								},
+								{
+									"key": "company_name",
+									"value": "custome company name",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}update-profile",
+							"host": [
+								"{{SITE_URL}}update-profile"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Store Contact Book",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contacts",
+									"type": "file",
+									"src": "/D:/c-drive/download/Demo.txt"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-contact-book",
+							"host": [
+								"{{SITE_URL}}store-contact-book"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Kyc Documents",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "pan_card_image",
+									"type": "file",
+									"src": "/D:/c-drive/download/_0-gallery/id-proof (4).png"
+								},
+								{
+									"key": "passport_image",
+									"type": "file",
+									"src": "/D:/c-drive/download/_0-gallery/70.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}update-kyc-documents",
+							"host": [
+								"{{SITE_URL}}update-kyc-documents"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Email",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "carlos@gmail.com",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}update-email",
+							"host": [
+								"{{SITE_URL}}update-email"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify PAN Card",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "pan_number",
+									"value": "BNZPM2501F",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}verify-pan-card",
+							"host": [
+								"{{SITE_URL}}verify-pan-card"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "REMOVED | Verify Addhar Number",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "addhar_number",
+									"value": "904044094303",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}verify-addhar-number",
+							"host": [
+								"{{SITE_URL}}verify-addhar-number"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Store Addhar Details",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "addhar_card_image_front",
+									"type": "file",
+									"src": "/D:/c-drive/download/_0-gallery/profile-cartoon (5).png"
+								},
+								{
+									"key": "addhar_card_image_back",
+									"type": "file",
+									"src": "/D:/c-drive/download/_0-gallery/administrator.png"
+								},
+								{
+									"key": "addhar_number",
+									"value": "45453656465",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-addhar-details",
+							"host": [
+								"{{SITE_URL}}store-addhar-details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Send Addhar Phone Otp",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "addhar_number",
+									"value": "925334263539",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}send-addhar-phone-otp",
+							"host": [
+								"{{SITE_URL}}send-addhar-phone-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Save Addhar Phone Otp",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "otp",
+									"value": "559932",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}save-addhar-phone-otp",
+							"host": [
+								"{{SITE_URL}}save-addhar-phone-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Basic Information",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "marital_status",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "lu_education_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "lu_profession_id",
+									"value": "4",
+									"type": "text"
+								},
+								{
+									"key": "pin_code",
+									"value": "85245",
+									"type": "text"
+								},
+								{
+									"key": "address_line_1",
+									"value": "sdfds",
+									"type": "text"
+								},
+								{
+									"key": "address_line_2",
+									"value": "fcxfgdg",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "gfgdffgfg",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}update-basic-information",
+							"host": [
+								"{{SITE_URL}}update-basic-information"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Reference Contacts",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "father_name",
+									"value": "sdfgh",
+									"type": "text"
+								},
+								{
+									"key": "mother_name",
+									"value": "fghjhgfds",
+									"type": "text"
+								},
+								{
+									"key": "contact_reference",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "family_phone",
+									"value": "aasdfghjuikolp",
+									"type": "text"
+								},
+								{
+									"key": "friend_name",
+									"value": "poiuytfrdeswaw",
+									"type": "text"
+								},
+								{
+									"key": "friend_phone",
+									"value": "sdfghjko",
+									"type": "text"
+								},
+								{
+									"key": "family_name",
+									"value": "my papa",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}update-reference-contacts",
+							"host": [
+								"{{SITE_URL}}update-reference-contacts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Eligibility Status",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-eligibility-status",
+							"host": [
+								"{{SITE_URL}}get-eligibility-status"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Profile Config",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "referral_code",
+									"value": "GYIPWC",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-profile-config",
+							"host": [
+								"{{SITE_URL}}get-profile-config"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Full Profile",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-full-profile",
+							"host": [
+								"{{SITE_URL}}get-full-profile"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Loan",
+			"item": [
+				{
+					"name": "Get Loan Type",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-loan-types",
+							"host": [
+								"{{SITE_URL}}get-loan-types"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Loan List",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-loan-list",
+							"host": [
+								"{{SITE_URL}}get-loan-list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Applied Loans",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-applied-loans",
+							"host": [
+								"{{SITE_URL}}get-applied-loans"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Current Loan",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-current-loan",
+							"host": [
+								"{{SITE_URL}}get-current-loan"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Applied Loan Details",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "loan_id",
+									"value": "21",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-applied-loan-details",
+							"host": [
+								"{{SITE_URL}}get-applied-loan-details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Store Loan Installment",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "loan_installment_id",
+									"value": "30",
+									"type": "text"
+								},
+								{
+									"key": "payment_id",
+									"value": "sfghjkl;kjhgfdsfghjkl",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-loan-installment",
+							"host": [
+								"{{SITE_URL}}store-loan-installment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Coupon",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-coupon",
+							"host": [
+								"{{SITE_URL}}get-coupon"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Loan Details",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "id",
+									"value": "12",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-loan-details",
+							"host": [
+								"{{SITE_URL}}get-loan-details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Sign Service Otp",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "otp",
+									"value": "986627",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}verify-sign-service-otp",
+							"host": [
+								"{{SITE_URL}}verify-sign-service-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Biometric",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "loan_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "passport_image",
+									"type": "file",
+									"src": "/D:/c-drive/download/_0-gallery/70.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}verify-biometric",
+							"host": [
+								"{{SITE_URL}}verify-biometric"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Apply For Loan",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "loan_type_id",
+									"value": "8",
+									"type": "text"
+								},
+								{
+									"key": "accident_cover",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "loan_purpose_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "bank_account_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_id",
+									"value": "fdsffgfsd",
+									"type": "text"
+								},
+								{
+									"key": "ip_address",
+									"value": "6546466",
+									"type": "text"
+								},
+								{
+									"key": "coupon_id",
+									"value": "3",
+									"type": "text"
+								},
+								{
+									"key": "coin",
+									"value": "8",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}apply-for-loan",
+							"host": [
+								"{{SITE_URL}}apply-for-loan"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Check Coupon Code",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "coupon_code",
+									"value": "APLFST",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}check-coupon-code",
+							"host": [
+								"{{SITE_URL}}check-coupon-code"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Bank",
+			"item": [
+				{
+					"name": "Get Bank Account List",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-bank-account-list",
+							"host": [
+								"{{SITE_URL}}get-bank-account-list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Store Bank Account",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "id",
+									"value": "1",
+									"description": "pass id if edit record",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "customer_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "bank_name_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "account_holder_name",
+									"value": "Prayosha",
+									"type": "text"
+								},
+								{
+									"key": "account_number",
+									"value": "66003052434",
+									"type": "text"
+								},
+								{
+									"key": "ifsc_code",
+									"value": "SBIN0060017",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{SITE_URL}}store-bank-account",
+							"host": [
+								"{{SITE_URL}}store-bank-account"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Development Helpers API",
+			"item": [
+				{
+					"name": "Get Current Otp",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{AUTH_TOKEN}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{SITE_URL}}get-current-otp",
+							"host": [
+								"{{SITE_URL}}get-current-otp"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Test",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": {
+					"raw": "{{SITE_URL}}test",
+					"host": [
+						"{{SITE_URL}}test"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
